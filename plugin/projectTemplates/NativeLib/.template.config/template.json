@@ -1,0 +1,70 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "corgi",
+    "name": "Dual Library",
+    "description": "Native C++ library built as both a DLL and a static LIB, with a Google Test (vcpkg) test project",
+    "defaultName": "NativeLib1",
+    "classifications": [ "Common", "Library" ],
+    "identity": "Jetbrains.Community.Library.Cpp.Dual",
+    "shortName": "cppduallib",
+    "tags": {
+        "type": "solution",
+        "platform": "C++",
+        "category": "Dual Library",
+        "OS": "Windows",
+        "language": "C++"
+    },
+    "sourceName": "NativeLib",
+    "preferNameDirectory": false,
+    "guids": [
+        "{11111111-1111-1111-1111-111111111111}",
+        "{22222222-2222-2222-2222-222222222222}",
+        "{33333333-3333-3333-3333-333333333333}"
+    ],
+    "specialCustomOperations": {
+        "**/include/**/*.h": {}
+    },
+    "symbols": {
+        "UppercaseName": {
+            "type": "derived",
+            "valueSource": "name",
+            "valueTransform": "upperCase",
+            "replaces": "NATIVELIB"
+        },
+        "CppWindowsSdkVersion": {
+            "type": "parameter",
+            "datatype": "text",
+            "replaces": "WINDOWS_TARGET_PLATFORM_VERSION",
+            "defaultValue": "10.0.28000.0"
+        },
+        "PlatformToolset": {
+            "type": "parameter",
+            "description": "Version of the tools used to compile and link your project.",
+            "datatype": "text",
+            "replaces": "PLATFORM_TOOLSET",
+            "isRequired": true,
+            "defaultValue": "v145"
+        },
+        "Description": {
+            "type": "parameter",
+            "datatype": "text",
+            "replaces": "PROJECT_DESCRIPTION",
+            "defaultValue": "Native C++ Library"
+        }
+    },
+    "primaryOutputs": [
+        { "path": "NativeLib.slnx" },
+        { "path": "NativeLib/source/Version.cpp" }
+    ],
+    "postActions": [
+        {
+            "description": "Opens Version.cpp in the editor",
+            "manualInstructions": [],
+            "actionId": "84C0DA21-51C8-4541-9940-6CA19AF04EE6",
+            "args": {
+                "files": "1"
+            },
+            "continueOnError": true
+        }
+    ]
+}

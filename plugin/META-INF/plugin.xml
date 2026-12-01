@@ -1,0 +1,10 @@
+<idea-plugin>
+    <id>com.corgi.nativelib-templates</id>
+    <name>NativeLib Project Templates</name>
+    <version>1.0.0</version>
+    <vendor>corgi</vendor>
+    <description><![CDATA[Adds a "Dual Library" project type to Rider's New Project dialog (Native C++):
+a library built as both a DLL and a static LIB, with a Google Test (vcpkg) test project.]]></description>
+    <depends>com.intellij.modules.platform</depends>
+    <idea-version since-build="263.7307"/>
+</idea-plugin>

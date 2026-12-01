@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="NativeLib/NativeLib.DLL.vcxproj" />
+  <Project Path="NativeLib/NativeLib.LIB.vcxproj" />
+  <Folder Name="/NativeLib.Tests/">
+    <Project Path="NativeLib.Tests/IntegrationTest/IntegrationTest.vcxproj" />
+  </Folder>
+</Solution>
